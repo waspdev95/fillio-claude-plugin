@@ -1,5 +1,5 @@
 {
-  "name": "fillio",
+  "name": "fillio-forms",
   "displayName": "Fillio Forms",
   "version": "1.0.0",
   "description": "Create forms, surveys and RSVPs, publish them, read responses and summarize results in your Fillio account.",
@@ -8,7 +8,7 @@
   "repository": "https://github.com/waspdev95/fillio-claude-plugin",
   "license": "MIT",
   "keywords": ["forms", "form builder", "surveys", "questionnaire", "rsvp", "registration", "sign-up", "responses", "results", "csv export", "templates", "quiz", "feedback"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://fillio.so/mcp",
   "supportUrl": "https://fillio.so/support",
   "privacyPolicyUrl": "https://fillio.so/legal/privacy",

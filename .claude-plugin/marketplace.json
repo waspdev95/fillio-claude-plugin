@@ -1,13 +1,21 @@
 {
-  "name": "fillio",
-  "owner": { "name": "Fillio", "url": "https://fillio.so" },
+  "name": "fillio-forms",
+  "owner": {
+    "name": "Fillio",
+    "url": "https://fillio.so"
+  },
   "plugins": [
     {
-      "name": "fillio",
+      "name": "fillio-forms",
       "source": "./",
       "description": "Create forms, surveys and RSVPs, publish them, read responses and summarize results in your Fillio account.",
       "category": "productivity",
-      "tags": ["forms", "surveys", "rsvp", "responses"]
+      "tags": [
+        "forms",
+        "surveys",
+        "rsvp",
+        "responses"
+      ]
     }
   ]
 }

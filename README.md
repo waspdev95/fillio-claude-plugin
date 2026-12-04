@@ -10,7 +10,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add waspdev95/fillio-claude-plugin
-/plugin install fillio@fillio
+/plugin install fillio-forms@fillio-forms
 ```
 
 Or add only the MCP server:

@@ -1,4 +1,4 @@
-# Fillio for Claude
+# Fillio Forms for Claude
 
 Create forms, surveys and RSVPs, publish them, read responses and summarize results in your [Fillio](https://fillio.so) account, from Claude.
 
